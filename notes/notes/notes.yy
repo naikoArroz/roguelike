@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"notes",
+  "name":"notes",
+  "parent":{
+    "name":"roguelike",
+    "path":"roguelike.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

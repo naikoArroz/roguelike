@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"functions",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"functions",
+  "parent":{
+    "name":"roguelike",
+    "path":"roguelike.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

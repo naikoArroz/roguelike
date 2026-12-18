@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"define_keys",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"define_keys",
+  "parent":{
+    "name":"roguelike",
+    "path":"roguelike.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
