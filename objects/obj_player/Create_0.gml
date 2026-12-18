@@ -30,5 +30,5 @@ state = player_states.normal
 
 invulnerable = false
 
-
+hp = 5 
 

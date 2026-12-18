@@ -98,3 +98,9 @@ if shoottimer > 0 {
 }
 yspd = _movey * spd 
 xspd = _movex * spd 
+
+if !invulnerable {
+
+    getdamaged()
+
+}
