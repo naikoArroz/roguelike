@@ -1,3 +1,1 @@
-function functions(){
-
-}
+//make the particle and vfx funcs

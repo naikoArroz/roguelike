@@ -21,6 +21,7 @@
   "resources":[
     {"id":{"name":"notes","path":"notes/notes/notes.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_shoot","path":"objects/obj_shoot/obj_shoot.yy",},},
     {"id":{"name":"obj","path":"objects/obj/obj.yy",},},
     {"id":{"name":"rm","path":"rooms/rm/rm.yy",},},
     {"id":{"name":"define_keys","path":"scripts/define_keys/define_keys.yy",},},
