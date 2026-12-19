@@ -63,7 +63,7 @@ switch (state) {
 
         dashtimer--
 
-        var _phantom = instance_create_depth(x,y, depth+1, obj_dash_phantom)
+        var _phantom = instance_create_depth(x,y, depth+1, obj_phantom)
         _phantom.sprite_index = sprite_index
         _phantom.image_index = image_index
         _phantom.image_xscale = image_xscale
@@ -80,6 +80,14 @@ switch (state) {
 
 
     break;
+
+
+
+}
+
+if hp = 0 {
+
+    //ded
 
 }
 
@@ -101,6 +109,6 @@ xspd = _movex * spd
 
 if !invulnerable {
 
-    getdamaged()
+    getdamaged(hp, obj_damage_player)
 
 }

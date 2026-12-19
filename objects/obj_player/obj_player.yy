@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"13984f9f_404a_4124_864e_2c0599f673d3",
+    "path":"sprites/13984f9f_404a_4124_864e_2c0599f673d3/13984f9f_404a_4124_864e_2c0599f673d3.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
